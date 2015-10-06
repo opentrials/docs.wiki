@@ -1,4 +1,4 @@
-## Analysis of a Trial Data Model
+## Analysis of a Reference Trial Data Model
 
 #### To get overview of the clinicaltrials.gov data model
 - copy text from `https://www.clinicaltrials.gov/ct2/html/images/info/public.xsd`
