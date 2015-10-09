@@ -6,7 +6,7 @@ Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-da
 
 ### overall_status
 
-Trials status is enumerable field. Only one value from the list can be used:
+Trials status is an enumerable field. Only one value from the list can be used:
 
 - recruitment_status_enum
     - Active, not recruiting
