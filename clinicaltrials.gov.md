@@ -2,7 +2,9 @@
 
 Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md).
 
-## overall_status
+## Notes about fields
+
+### overall_status
 
 Trials status is enumerable field. Only one value from the list can be used:
 
