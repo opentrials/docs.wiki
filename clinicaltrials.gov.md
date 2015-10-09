@@ -4,11 +4,11 @@ Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-da
 
 ## Notes about fields
 
-### overall_status
+There are some amount of fields with enumerable type. For those fields only one value from the list can be used.
 
-Trials status is an enumerable field. Only one value from the list can be used:
+### overall_status (enum)
 
-- recruitment_status_enum
+- recruitment_status (enum)
     - Active, not recruiting
     - Completed
     - Enrolling by invitation
@@ -17,17 +17,15 @@ Trials status is an enumerable field. Only one value from the list can be used:
     - Suspended
     - Terminated
     - Withdrawn
-- expanded_access_status_enum
+- expanded_access_status (enum)
     - Available
     - No longer available
     - Temporarily not available
     - Approved for marketing
-- redacted_record_status_enum
+- redacted_record_status (enum)
     - Withheld
 
-### phase
-
-Trials phase is an enumerable field. Only one value from the list can be used:
+### phase (enum)
 
 - N/A
 - Phase 0
@@ -37,3 +35,11 @@ Trials phase is an enumerable field. Only one value from the list can be used:
 - Phase 2/Phase 3
 - Phase 3
 - Phase 4
+
+### study_type (enum)
+
+- Expanded Access
+- Interventional
+- N/A
+- Observational
+- Observational [Patient Registry]
