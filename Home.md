@@ -1,4 +1,4 @@
-## Open Trials
+## Open Trials Wiki
 
 Welcome to the Open Trials wiki pages!
 
