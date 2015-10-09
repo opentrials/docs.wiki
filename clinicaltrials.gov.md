@@ -4,7 +4,7 @@ Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-da
 
 ## Notes about fields
 
-There are some amount of fields with enumerable type. For those fields only one value from the list can be used.
+There are some amount of fields with enumerable type. For those fields (marked as enum) only one value from the list can be used.
 
 ### overall_status (enum)
 
@@ -43,3 +43,8 @@ There are some amount of fields with enumerable type. For those fields only one 
 - N/A
 - Observational
 - Observational [Patient Registry]
+
+### study_design (string)
+
+Trial study design is a free text string, not enum! Example:
+> Allocation: Randomized, Endpoint Classification: Safety Study, Intervention Model: Parallel Assignment, Masking: Single Blind (Subject), Primary Purpose: Treatment
