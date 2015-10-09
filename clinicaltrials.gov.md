@@ -24,3 +24,16 @@ Trials status is an enumerable field. Only one value from the list can be used:
     - Approved for marketing
 - redacted_record_status_enum
     - Withheld
+
+### phase
+
+Trials phase is an enumerable field. Only one value from the list can be used:
+
+- N/A
+- Phase 0
+- Phase 1
+- Phase 1/Phase 2
+- Phase 2
+- Phase 2/Phase 3
+- Phase 3
+- Phase 4
