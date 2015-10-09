@@ -1,6 +1,6 @@
 # Notes from clinicaltrials.gov
 
-Full data model - https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md
+Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md).
 
 ## overall_status_enum
 
