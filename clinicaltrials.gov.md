@@ -48,3 +48,9 @@ There are some amount of fields with enumerable type. For those fields (marked a
 
 Trial study design is a free text string, not enum! Example:
 > Allocation: Randomized, Endpoint Classification: Safety Study, Intervention Model: Parallel Assignment, Masking: Single Blind (Subject), Primary Purpose: Treatment
+
+### biospec_retention (enum)
+
+- None Retained
+- Samples With DNA
+- Samples Without DNA
