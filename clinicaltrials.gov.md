@@ -2,7 +2,9 @@
 
 Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md).
 
-## overall_status_enum
+## overall_status
+
+Trials status is enumerable field. Only one value from the list can be used:
 
 - recruitment_status_enum
     - Active, not recruiting
