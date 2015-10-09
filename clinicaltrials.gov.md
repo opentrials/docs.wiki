@@ -1,0 +1,22 @@
+# Notes from clinicaltrials.gov
+
+Full data model - https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md
+
+## overall_status_enum
+
+- recruitment_status_enum
+    - Active, not recruiting
+    - Completed
+    - Enrolling by invitation
+    - Not yet recruiting
+    - Recruiting
+    - Suspended
+    - Terminated
+    - Withdrawn
+- expanded_access_status_enum
+    - Available
+    - No longer available
+    - Temporarily not available
+    - Approved for marketing
+- redacted_record_status_enum
+    - Withheld
