@@ -54,3 +54,10 @@ Trial study design is a free text string, not enum! Example:
 - None Retained
 - Samples With DNA
 - Samples Without DNA
+
+## Other notes
+
+### yes_no (enum)
+
+- Yeas
+- No
