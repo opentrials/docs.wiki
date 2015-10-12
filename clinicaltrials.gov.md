@@ -128,5 +128,5 @@ Trial study design is a free text string, not enum! Example:
 
 ### yes_no (enum)
 
-- Yeas
+- Yes
 - No
