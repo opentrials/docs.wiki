@@ -78,9 +78,22 @@ keywords
 
 Full data model - [link](https://github.com/okfn/opentrials-datamodel/blob/master/README.md)
 
-Our ideal data model is a much less comprehensive than clinicaltrials.gov model. We have a really different naming of many of fields. And we do not have many fields existed on clinicaltrials.gov also. But in some core areas like `title, sample_size, conditions, interventions, sample_size etc` there is a base similarity. 
+Our ideal data model is a much less comprehensive than clinicaltrials.gov model. We have a really different naming of many of fields. And we do not have many fields existed on clinicaltrials.gov also. But in some core areas like (free field naming):
 
-On this iteration of modelling it looks like it's not worth it to map our data model (it will change a lot later) to the clinicaltrials.gov model.
+```
+title
+sponsors
+conditions
+eligibility
+sample_size
+contacts
+countries
+interventions
+outcomes
+```
+etc there is a base similarity. 
+
+On this iteration of modelling it looks like it's not worth it to map our data model (it will change a lot later) more granularly to the clinicaltrials.gov model.
 
 ## Notes about fields
 
