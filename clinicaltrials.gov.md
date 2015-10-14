@@ -93,7 +93,7 @@ outcomes
 ```
 etc there is a base similarity. 
 
-On this iteration of modelling it looks like it's not worth it to map our data model (it will change a lot later) more granularly to the clinicaltrials.gov model.
+On this iteration of modelling it looks like it's not worth it to map our data model (it will change a lot later) more granularly to the clinicaltrials.gov model. At least before we will have other scraper registry.
 
 ## Notes about fields
 
