@@ -1,4 +1,4 @@
-# Notes from clinicaltrials.gov
+# Data model of clinicaltrials.gov
 
 Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-data/blob/master/MODEL.md).
 
@@ -7,69 +7,80 @@ Full data model - [link](https://github.com/okfn/opentrials-clinicaltrailsgov-da
 ```
 # Plain value fields
 
-download_date = scrapy.Field()
-link_text = scrapy.Field()
-url = scrapy.Field()
-org_study_id = scrapy.Field()
-nct_id = scrapy.Field()
-brief_title = scrapy.Field()
-acronym = scrapy.Field()
-official_title = scrapy.Field()
-source = scrapy.Field()
-brief_summary = scrapy.Field()
-detailed_description = scrapy.Field()
-overall_status = scrapy.Field()
-why_stopped = scrapy.Field()
-start_date = scrapy.Field()
-completion_date = scrapy.Field()
-primary_completion_date = scrapy.Field()
-phase = scrapy.Field()
-study_type = scrapy.Field()
-study_design = scrapy.Field()
-target_duration = scrapy.Field()
-number_of_arms = scrapy.Field()
-number_of_groups = scrapy.Field()
-enrollment = scrapy.Field()
-biospec_retention = scrapy.Field()
-biospec_descr = scrapy.Field()
-verification_date = scrapy.Field()
-lastchanged_date = scrapy.Field()
-firstreceived_date = scrapy.Field()
-is_fda_regulated = scrapy.Field()
-is_section_801 = scrapy.Field()
-has_expanded_access = scrapy.Field()
+download_date
+link_text
+url
+org_study_id
+nct_id
+brief_title
+acronym
+official_title
+source
+brief_summary
+detailed_description
+overall_status
+why_stopped
+start_date
+completion_date_actual
+completion_date_anticipated
+primary_completion_date_actual
+primary_completion_date_anticipated
+phase
+study_type
+study_design
+target_duration
+number_of_arms
+number_of_groups
+enrollment_actual
+enrollment_anticipated
+biospec_retention
+biospec_descr
+verification_date
+lastchanged_date
+firstreceived_date
+is_fda_regulated
+is_section_801
+has_expanded_access
 
 # Dict value fields
 
-oversight_info = scrapy.Field()
-eligibility = scrapy.Field()
-overall_official = scrapy.Field()
-overall_contact = scrapy.Field()
-overall_contact_backup = scrapy.Field()
-responsible_party = scrapy.Field()
-clinical_results = scrapy.Field()
-condition_browse = scrapy.Field()
-intervention_browse = scrapy.Field()
+oversight_info
+eligibility
+overall_contact
+overall_contact_backup
+responsible_party
+clinical_results
+condition_browse
+intervention_browse
 
 # List value fields
 
-secondary_ids = scrapy.Field()
-nct_aliases = scrapy.Field()
-sponsors = scrapy.Field()
-primary_outcomes = scrapy.Field()
-secondary_outcomes = scrapy.Field()
-other_outcomes = scrapy.Field()
-conditions = scrapy.Field()
-arm_groups = scrapy.Field()
-interventions = scrapy.Field()
-locations = scrapy.Field()
-location_countries = scrapy.Field()
-removed_countries = scrapy.Field()
-link = scrapy.Field()
-reference = scrapy.Field()
-results_reference = scrapy.Field()
-keywords = scrapy.Field()
+secondary_ids
+nct_aliases
+sponsors
+primary_outcomes
+secondary_outcomes
+other_outcomes
+conditions
+arm_groups
+interventions
+overall_officials
+locations
+location_countries
+removed_countries
+links
+references
+results_references
+keywords
 ```
+
+## Comparison to ideal data model
+
+Full data model - [link](https://github.com/okfn/opentrials-datamodel/blob/master/README.md)
+
+Our ideal data model is a much less comprehensive than clinicaltrials.gov model. We have a really different naming of many of fields. And we do not have many fields existed on clinicaltrials.gov also. But in some core areas like `title, sample_size, conditions, interventions, sample_size etc` there is a base similarity. 
+
+On this iteration of modelling it looks like it's not worth it to map our data model (it will change a lot later) to the clinicaltrials.gov model.
 
 ## Notes about fields
 
